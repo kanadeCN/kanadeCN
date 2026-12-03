@@ -2,18 +2,30 @@
 
 ### Hi there 👋 I'm KanadeCN
 
-A Chinese student who love animate & coding.
+A Chinese Colledge student who love animate & coding.
 
-I'm learning:
 
-![CSS](https://img.shields.io/badge/Web-CSS-purple?style=flat-square) ![C](https://img.shields.io/badge/-C-007396?style=flat-square&logo=C&logoColor=fff)
- ![Python](https://img.shields.io/badge/-Python-007396?style=flat-square&logo=Python&logoColor=yellow)
+My present stack:
 
-My development tools & platforms:
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-F34C7C?logo=cplusplus&logoColor=white)
 
-![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-007ACC?style=flat-square&logo=Visual%20Studio%20Code&logoColor=fff) ![Microsoft Edge](https://img.shields.io/badge/-Microsoft%20Edge-0078D7?style=flat-square&logo=Microsoft%20Edge&logoColor=fff) ![Github](https://img.shields.io/badge/-Github-181717?style=flat-square&logo=Github&logoColor=fff) ![Cloudflare](https://img.shields.io/badge/-Cloudflare-2088FF?style=flat-square&logo=Cloudflare&logoColor=orange) ![iOS](https://img.shields.io/badge/-iPadOS_16.3.1-black?style=flat-square&logo=Apple&logoColor=fff) ![Windows](https://img.shields.io/badge/-Windows-0078D6?style=flat-square&logo=Windows&logoColor=fff) ![LinuxMint](https://img.shields.io/badge/-LinuxMint-E95420?style=flat-square&logo=LinuxMint&logoColor=fff) 
+ ![Linux](https://img.shields.io/badge/Linux-000000?logo=linux&logoColor=white)
 
-### Project(s)
+What I'm learning:
+
+![Rust](https://img.shields.io/badge/Rust-DDA383?logo=rust&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
+
+
+My development/learning tools & env:
+
+![Fedora](https://img.shields.io/badge/Fedora-294172?logo=fedora&logoColor=white)
+![Debian](https://img.shields.io/badge/Debian-A81D33?logo=debian&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
+![opencode](https://img.shields.io/badge/opencode-000000?logo=opencode&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?logoColor=white)
+![Neovim](https://img.shields.io/badge/Neovim-57A143?logo=neovim&logoColor=white)
+
+### My projects
 
 * [![BWB](https://img.shields.io/badge/Archived-BWB-blue?style=flat-square)](https://bwb.js.org)
 * [![Site](https://img.shields.io/badge/Misaka_Fans-blue?style=flat-square)](https://misaka-fans.space) 
